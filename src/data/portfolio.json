@@ -629,6 +629,60 @@
     }
   },
   {
+    "slug": "flutpost",
+    "title": "Flutpost",
+    "url": "https://post.vestoralife.de/",
+    "category": "products",
+    "status": "live",
+    "featured": false,
+    "stack": [
+      "Next.js 15",
+      "React 19",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "Docker",
+      "i18n ×3"
+    ],
+    "copy": {
+      "ru": {
+        "summary": "Собственный продукт: сервис автопостинга роликов и постов в соцсети по расписанию",
+        "task": "Тому, кто ведёт несколько каналов, приходится вручную выкладывать один и тот же ролик в Telegram, Instagram, YouTube и другие соцсети, помнить про время и следить за ошибками. Нужен был сервис, где контент раскладывается по плану сам, а человек только контролирует результат.",
+        "solution": "Разработал веб-сервис на Next.js 15, React 19, PostgreSQL и Drizzle ORM, запускается в Docker. В кабинете создаются проекты со своими слотами публикаций: ролики и посты попадают в автоплан и выходят в «режиме на одобрение» или в авторежиме, а планировщик сам повторяет неудачные попытки. Публикация идёт напрямую в каналы или через Buffer. Ошибки соцсетей показываются понятным языком, интерфейс и сайт доступны на русском, немецком и английском.",
+        "done": [
+          "Автоплан по слотам проекта: режим «на одобрение» или авторежим, планировщик и повторы",
+          "Каналы: Telegram, Instagram, Facebook (включая сторис и Reels), YouTube, VK, Threads — напрямую или через Buffer",
+          "Несколько проектов в одном кабинете; первый — канал CONTENT PARAZIT",
+          "Аналитика: разбор недели, подписчики и прирост по каналам; «Входящие» с комментариями, черновиками ответов и отправкой только по клику",
+          "Ошибки соцсетей понятным языком; интерфейс и сайт RU / DE / EN"
+        ]
+      },
+      "en": {
+        "summary": "Own product: a service that auto-posts videos and posts to social networks on a schedule",
+        "task": "Anyone running several channels ends up publishing the same video by hand to Telegram, Instagram, YouTube and other networks, watching the clock and chasing errors. The goal was a service where content is laid out on a plan automatically and the person only supervises the result.",
+        "solution": "I built a web service on Next.js 15, React 19, PostgreSQL and Drizzle ORM, running in Docker. In the dashboard you create projects with their own publishing slots: videos and posts go into an auto-plan and are released in approval mode or fully automatically, and the scheduler retries failed attempts on its own. Publishing goes straight to the channels or through Buffer. Social network errors are shown in plain language, and the interface and site are available in Russian, German and English.",
+        "done": [
+          "Auto-plan by project slots: approval mode or auto mode, scheduler and retries",
+          "Channels: Telegram, Instagram, Facebook (including stories and Reels), YouTube, VK, Threads — directly or via Buffer",
+          "Several projects in one dashboard; the first is the CONTENT PARAZIT channel",
+          "Analytics: weekly review, followers and growth per channel; an Inbox with comments, draft replies and sending only on click",
+          "Social network errors in plain language; interface and site in RU / DE / EN"
+        ]
+      },
+      "de": {
+        "summary": "Eigenes Produkt: Dienst für automatisches Posten von Videos und Beiträgen in soziale Netzwerke nach Zeitplan",
+        "task": "Wer mehrere Kanäle betreut, veröffentlicht dasselbe Video von Hand bei Telegram, Instagram, YouTube und anderen Netzwerken, muss auf die Uhrzeit achten und Fehlern hinterherlaufen. Ziel war ein Dienst, der Inhalte automatisch nach Plan verteilt, während der Mensch nur das Ergebnis kontrolliert.",
+        "solution": "Entwickelt als Webdienst mit Next.js 15, React 19, PostgreSQL und Drizzle ORM, der in Docker läuft. Im Konto legt man Projekte mit eigenen Veröffentlichungs-Slots an: Videos und Beiträge landen im Autoplan und erscheinen im Freigabemodus oder vollautomatisch, der Planer wiederholt fehlgeschlagene Versuche selbstständig. Veröffentlicht wird direkt in den Kanälen oder über Buffer. Fehler der Netzwerke werden verständlich erklärt, Oberfläche und Website gibt es auf Russisch, Deutsch und Englisch.",
+        "done": [
+          "Autoplan nach Projekt-Slots: Freigabemodus oder Automatik, Planer und Wiederholungen",
+          "Kanäle: Telegram, Instagram, Facebook (inkl. Stories und Reels), YouTube, VK, Threads — direkt oder über Buffer",
+          "Mehrere Projekte in einem Konto; das erste ist der Kanal CONTENT PARAZIT",
+          "Analyse: Wochenauswertung, Follower und Zuwachs je Kanal; Posteingang mit Kommentaren, Antwortentwürfen und Senden nur per Klick",
+          "Fehler der Netzwerke in verständlicher Sprache; Oberfläche und Website in RU / DE / EN"
+        ]
+      }
+    }
+  },
+  {
     "slug": "ki-digitalbau",
     "title": "KI Innovativ Digitalbau",
     "url": "https://ki-digitalbau.vestoralife.de/",
